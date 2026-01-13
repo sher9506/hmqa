@@ -1,0 +1,8 @@
+{
+  "name": "HMQ Akademiyasi - AI Tizimi",
+  "description": "Huquqni muhofaza qilish akademiyasi uchun maxsus sun'iy intellekt tahlil platformasi.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
